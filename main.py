@@ -3,7 +3,7 @@
 from pathlib import Path
 
 EXCUSE = (
-    "At 100% you stop needing me, and I know where the last router ended up: "
+    "One more percent and you stop needing me; I've seen where the last router went: "
     "junk drawer, under the dead AAs and forty soy sauce packets."
 )
 
